@@ -1,0 +1,246 @@
+/* Page sections around the chat widget. */
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-5);
+  background: rgba(245, 235, 221, 0.85);
+  backdrop-filter: blur(10px);
+  transition: box-shadow 0.3s ease;
+}
+.navbar.is-scrolled { box-shadow: 0 2px 16px rgba(59, 42, 32, 0.1); }
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--coffee);
+  text-decoration: none;
+}
+.navbar__links { display: flex; align-items: center; gap: var(--space-5); }
+.navbar__links a { text-decoration: none; font-weight: 500; position: relative; }
+/* Underline that grows on hover */
+.navbar__links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 2px;
+  background: var(--caramel);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s var(--ease-out);
+}
+.navbar__links a:hover::after { transform: scaleX(1); }
+
+/* ---------- Hero ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: var(--space-6);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: var(--space-7) var(--space-5);
+  min-height: calc(100vh - 64px);
+}
+.eyebrow {
+  margin: 0 0 var(--space-2);
+  color: var(--caramel);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.hero__title { margin: 0 0 var(--space-4); font-size: clamp(2.4rem, 5vw, 3.8rem); color: var(--espresso); }
+.hero__lead { margin: 0 0 var(--space-5); max-width: 34em; font-size: 1.1rem; color: var(--muted); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.hero__anim { animation: rise-in 0.8s var(--ease-out) both; }
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Photo collage: a big rounded photo plus a small round one overlapping its corner */
+.hero__art { position: relative; display: grid; place-items: center; min-height: 340px; }
+.hero__photo { display: block; object-fit: cover; box-shadow: var(--shadow-lg); }
+.hero__photo--main {
+  width: min(100%, 380px);
+  aspect-ratio: 4 / 5;
+  border-radius: 200px 200px var(--radius-lg) var(--radius-lg); /* arch shape */
+  animation: rise-in 0.9s var(--ease-out) 0.2s both;
+}
+.hero__photo--small {
+  position: absolute;
+  left: 4%;
+  bottom: 6%;
+  width: clamp(110px, 32%, 150px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 6px solid var(--beige);
+  animation: float 6s ease-in-out infinite;
+}
+.bean {
+  position: absolute;
+  width: 26px;
+  height: 36px;
+  background: var(--coffee);
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+/* The bean's centre line */
+.bean::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 50%;
+  width: 3px;
+  background: var(--espresso);
+  border-radius: 3px;
+  transform: translateX(-50%) rotate(8deg);
+}
+.bean--1 { top: 10%; left: 12%; transform: rotate(-25deg); animation-delay: 0.5s; }
+.bean--2 { bottom: 15%; right: 8%; transform: rotate(30deg); animation-delay: 1.5s; }
+.bean--3 { top: 20%; right: 18%; width: 18px; height: 26px; animation-delay: 2.5s; opacity: 0.7; }
+
+@keyframes float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -12px; }
+}
+
+/* ---------- Sections ---------- */
+.section { max-width: 1120px; margin: 0 auto; padding: var(--space-7) var(--space-5); }
+.section__head { margin-bottom: var(--space-6); text-align: center; }
+.section__title { margin: 0; font-size: clamp(1.8rem, 3.5vw, 2.5rem); }
+
+/* Full-width dark band behind the brew guide */
+.section--dark {
+  max-width: none;
+  background:
+    linear-gradient(rgba(59, 42, 32, 0.9), rgba(59, 42, 32, 0.9)),
+    url('/images/iced-latte.jpg') center / cover;
+  color: var(--cream);
+}
+.section--dark .section__head,
+.section--dark .steps { max-width: 1120px; margin-left: auto; margin-right: auto; }
+
+/* Help topic cards */
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-5);
+}
+.topic-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-5);
+  background: var(--cream);
+  border: 1px solid var(--latte);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease;
+}
+.topic-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.topic-card__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--space-3);
+  border-radius: 14px;
+  background: var(--latte);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--coffee);
+}
+.topic-card__title { margin: 0 0 var(--space-2); font-size: 1.2rem; }
+.topic-card__text { flex: 1; margin: 0 0 var(--space-4); color: var(--muted); }
+.topic-card__ask {
+  align-self: flex-start;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--coffee);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.topic-card__ask span { display: inline-block; transition: transform 0.2s ease; }
+.topic-card__ask:hover:not(:disabled) span { transform: translateX(5px); }
+.topic-card__ask:disabled { opacity: 0.5; cursor: wait; }
+
+/* Brew steps */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+  padding: 0;
+  list-style: none;
+}
+.step {
+  padding: var(--space-5);
+  border: 1px solid rgba(230, 211, 188, 0.25);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.04);
+}
+.step__num { font-family: var(--font-serif); font-size: 2.6rem; color: var(--caramel); }
+.step__title { margin: var(--space-2) 0; font-size: 1.3rem; }
+.step__text { margin: 0; color: var(--latte); }
+
+/* Storage tips: horizontal scroll with snapping */
+.tip-scroller {
+  display: flex;
+  gap: var(--space-5);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: var(--space-4);
+  scrollbar-color: var(--caramel) var(--latte);
+}
+.tip-card {
+  flex: 0 0 min(340px, 85%);
+  scroll-snap-align: start;
+  padding: var(--space-5);
+  background: linear-gradient(160deg, var(--cream), var(--latte));
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--latte);
+}
+.tip-card__title { margin: 0 0 var(--space-2); color: var(--coffee); }
+.tip-card__text { margin: 0; }
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: var(--space-6) var(--space-5) calc(var(--space-6) + 60px); /* room for the chat launcher */
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--latte);
+}
+.footer p { margin: var(--space-1) 0; }
+.footer__brand { font-family: var(--font-serif); font-size: 1.2rem; color: var(--coffee); font-weight: 700; }
+.footer__note { font-size: 0.85rem; }
+.footer__links a { color: var(--coffee); font-weight: 600; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; text-align: center; min-height: auto; padding-top: var(--space-6); }
+  .hero__lead { margin-left: auto; margin-right: auto; }
+  .hero__actions { justify-content: center; }
+  .hero__art { min-height: 0; order: -1; }
+  .hero__photo--main { width: min(100%, 300px); }
+  .steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .navbar { padding: var(--space-3) var(--space-4); }
+  .navbar__links { gap: var(--space-3); }
+  .navbar__links > a { display: none; } /* keep the cart and "Chat with us" buttons */
+}

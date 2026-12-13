@@ -1,0 +1,8 @@
+{
+  "note": "Offer banner (Part A). Shown only between startsAt and endsAt (both inclusive, ISO 8601 with time zone). Set enabled to false to hide it at once. The offer itself is kb-014.",
+  "enabled": true,
+  "text": "New here? Flat 15% off your first order",
+  "code": "BREW15",
+  "startsAt": "2026-12-01T00:00:00+05:30",
+  "endsAt": "2027-01-31T23:59:59+05:30"
+}

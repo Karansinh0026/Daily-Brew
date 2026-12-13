@@ -1,0 +1,77 @@
+{
+  "note": "All photos are from Wikimedia Commons and are used under the licence shown. None of them show Daily Brew products: Daily Brew is a made-up brand.",
+  "photos": [
+    {
+      "image": "/images/classic-cold-brew.jpg",
+      "title": "Japanese iced coffee - 01.jpg",
+      "author": "Quercus acuta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_iced_coffee_-_01.jpg",
+      "changes": "Resized by the Wikimedia thumbnailer. No other changes."
+    },
+    {
+      "image": "/images/hazelnut-cold-brew.jpg",
+      "title": "Hazelnut coffee, Bengaluru (2026) 01.jpg",
+      "author": "Gpkp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hazelnut_coffee,_Bengaluru_(2026)_01.jpg",
+      "changes": "Resized by the Wikimedia thumbnailer. No other changes."
+    },
+    {
+      "image": "/images/coffee-beans.jpg",
+      "title": "Roasted coffee beans in white bowl.png",
+      "author": "Alorin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans_in_white_bowl.png",
+      "changes": "Resized by the Wikimedia thumbnailer; converted from PNG to JPEG. No other changes."
+    },
+    {
+      "image": "/images/instant-coffee.jpg",
+      "title": "Instant Coffee In a Glass Jar.jpg",
+      "author": "CYYK",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Instant_Coffee_In_a_Glass_Jar.jpg",
+      "changes": "Resized by the Wikimedia thumbnailer. No other changes."
+    },
+    {
+      "image": "/images/cold-brew-coffee-bags.jpg",
+      "title": "Preparation of cold brew coffee 02.jpg",
+      "author": "Sage Ross",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Preparation_of_cold_brew_coffee_02.jpg",
+      "changes": "Resized by the Wikimedia thumbnailer. No other changes."
+    },
+    {
+      "image": "/images/hero-pour.jpg",
+      "title": "Japanese Iced Coffee.jpg",
+      "author": "Robijuniarta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_Iced_Coffee.jpg",
+      "changes": "Resized by the Wikimedia thumbnailer. No other changes."
+    },
+    {
+      "image": "/images/hero-beans.jpg",
+      "title": "Roasted coffee beans.jpg",
+      "author": "MarkSweep",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+      "changes": "Resized by the Wikimedia thumbnailer. No other changes."
+    },
+    {
+      "image": "/images/iced-latte.jpg",
+      "title": "Iced latte.jpg",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Iced_latte.jpg",
+      "changes": "Resized by the Wikimedia thumbnailer. No other changes."
+    }
+  ]
+}

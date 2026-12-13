@@ -1,0 +1,10 @@
+{
+  "note": "Products shown in the shop, in this order. Each slug loads products/<slug>.json. To add a product: add its JSON file and its slug here (no code change).",
+  "products": [
+    "classic-cold-brew",
+    "hazelnut-cold-brew",
+    "cold-brew-coffee-bags",
+    "coffee-beans",
+    "instant-coffee"
+  ]
+}

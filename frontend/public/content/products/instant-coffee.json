@@ -1,0 +1,42 @@
+{
+  "slug": "instant-coffee",
+  "kbSources": ["kb-005", "kb-008", "kb-010", "kb-012"],
+  "name": "Daily Brew Instant Coffee",
+  "size": "100 g jar",
+  "category": "Instant",
+  "tagline": "Pure freeze-dried coffee. About 50 cups a jar.",
+  "price": 249,
+  "mrp": null,
+  "image": { "src": "/images/instant-coffee.jpg", "alt": "Close-up of freeze-dried instant coffee granules in a glass jar" },
+  "badges": ["No chicory", "No added sugar"],
+  "description": "Freeze-dried 100% coffee for a quick cup, hot or iced. No added sugar and no chicory.",
+  "benefits": [
+    { "title": "Pure coffee", "text": "Freeze-dried 100% coffee, with no added sugar or chicory." },
+    { "title": "About 50 cups a jar", "text": "One 100 g jar makes about 50 cups." },
+    { "title": "Hot or iced in a minute", "text": "Stir into hot water or milk, or make an iced coffee with cold milk and ice." }
+  ],
+  "ingredients": "100% coffee (freeze-dried).",
+  "howToServe": [
+    "Hot: add 1 teaspoon (about 2 g) to 150 ml of hot water or milk and stir.",
+    "Iced: dissolve 1 teaspoon in 2 tablespoons of warm water, then add 200 ml cold milk and ice."
+  ],
+  "storage": "Keep the jar tightly closed in a cool, dry place and always use a dry spoon. Use within 3 months of opening.",
+  "faqs": [
+    { "q": "How much caffeine is in a cup?", "a": "About 60 mg per cup." },
+    { "q": "Does it contain chicory or sugar?", "a": "No. It's 100% freeze-dried coffee with no added sugar or chicory." },
+    { "q": "How many cups does a jar make?", "a": "About 50 cups from one 100 g jar." },
+    { "q": "How long does it keep after opening?", "a": "Keep the jar tightly closed in a cool, dry place, use a dry spoon, and use it within 3 months of opening." }
+  ],
+  "askBrewBuddy": [
+    "Can I use your instant coffee to make iced coffee?",
+    "How much caffeine is in a cup of your instant coffee?"
+  ],
+  "reviews": {
+    "note": "Sample reviews written for this demo store.",
+    "items": [
+      { "name": "Deepa G.", "rating": 4, "date": "2026-11-19", "text": "Dissolves quickly and tastes like real coffee, not bitter. Good value per cup." },
+      { "name": "Rahul T.", "rating": 5, "date": "2026-11-08", "text": "The iced coffee recipe on the jar is my summer go-to." },
+      { "name": "Sana Q.", "rating": 4, "date": "2026-10-25", "text": "Happy there's no chicory. Strong enough with one teaspoon." }
+    ]
+  }
+}

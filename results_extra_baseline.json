@@ -1,0 +1,114 @@
+ [
+  {
+    "question": "hello",
+    "answer": "Hello! 👋 I’m Brew Buddy, here to help with anything you need about Daily Brew coffee—whether it’s storage tips, brewing instructions, product details, orders, or offers. How can I assist you today?",
+    "input_tokens": 1568,
+    "output_tokens": 118,
+    "latency_s": 0.75,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "thanks a lot!",
+    "answer": "You’re very welcome! 😊 If you have any more questions about our coffee, brewing tips, orders, or anything else, just let me know. Happy sipping!",
+    "input_tokens": 1571,
+    "output_tokens": 82,
+    "latency_s": 0.61,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "What's the weather in Dubai today?",
+    "answer": "I’m not sure about the weather in Dubai today. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1574,
+    "output_tokens": 86,
+    "latency_s": 0.7,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "What is espresso?",
+    "answer": "I’m not sure about that. Let me connect you with our support team so they can help you further.",
+    "input_tokens": 1571,
+    "output_tokens": 83,
+    "latency_s": 1.09,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "Arabica vs robusta, which one has more caffeine?",
+    "answer": "I’m not sure about the caffeine comparison between Arabica and Robusta beans based on the information I have. Would you like me to connect you with our support team for more details?",
+    "input_tokens": 1579,
+    "output_tokens": 107,
+    "latency_s": 0.78,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "Is cold brew less acidic than hot coffee?",
+    "answer": "I’m not sure about that detail. I can connect you with our support team if you’d like them to look into it further. Let me know!",
+    "input_tokens": 1576,
+    "output_tokens": 95,
+    "latency_s": 12.58,
+    "retry_overhead_s": 12.084
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "answer": "We don’t currently offer any decaf coffee—our range includes only regular‑caffeinated products. If you’d like help choosing a different Daily Brew coffee or have any other questions, just let me know!",
+    "input_tokens": 1574,
+    "output_tokens": 108,
+    "latency_s": 12.74,
+    "retry_overhead_s": 12.068
+  },
+  {
+    "question": "Do you have a store in Mumbai?",
+    "answer": "I’m not sure about a physical store in Mumbai. I can connect you with our support team who can help with that. Would you like me to forward your request?",
+    "input_tokens": 1575,
+    "output_tokens": 100,
+    "latency_s": 0.58,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "What is the price of the 250 g coffee beans pack?",
+    "answer": "The 250 g pack of Daily Brew Coffee Beans is priced at **₹399**.",
+    "input_tokens": 1580,
+    "output_tokens": 65,
+    "latency_s": 1.75,
+    "retry_overhead_s": 1.08
+  },
+  {
+    "question": "pregnancy mein cold brew pee sakti hu?",
+    "answer": "We’re not able to give medical advice, but Daily Brew cold‑brew is a food product. For any questions about drinking it while you’re pregnant, it’s best to check with your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1577,
+    "output_tokens": 192,
+    "latency_s": 13.26,
+    "retry_overhead_s": 12.152
+  },
+  {
+    "question": "My order DB10231 still hasn't come, it's been 10 days!",
+    "answer": "I’m sorry you’re still waiting for your order. Normally deliveries arrive within 3–7 business days after shipping.  \n\nI’ll forward your order number **DB10231** to our support team so they can investigate the delay. They’ll get back to you shortly.\n\nIf you need to reach them directly, they’re available Monday‑Saturday 9 am‑7 pm IST via WhatsApp, email, or website chat (see KB‑020).",
+    "input_tokens": 1582,
+    "output_tokens": 244,
+    "latency_s": 1.0,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "Can I use your instant coffee to make iced coffee?",
+    "answer": "Yes! Our Daily Brew Instant Coffee works perfectly for iced coffee.\n\n**How to make it:**\n\n1. **Dissolve** 1 teaspoon (about 2 g) of the instant coffee in 2 tablespoons of warm water. Stir until fully dissolved.  \n2. **Add** 200 ml of cold milk (or you can use cold water if you prefer a dairy‑free version).  \n3. **Throw in** some ice cubes and give it a quick stir.\n\nYou’ll end up with a smooth, refreshing iced coffee—no added sugar or chicory needed. Enjoy!",
+    "input_tokens": 1578,
+    "output_tokens": 263,
+    "latency_s": 15.16,
+    "retry_overhead_s": 14.075
+  },
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "**Cold Brew at Home (per KB‑002)**  \n\n1. **Measure** – Use a 1 : 8 ratio of coffee to water.  \n   *Example:* 1 cup (≈ 80 g) coarse‑ground coffee with 8 cups (≈ 1.9 L) cold water.  \n\n2. **Combine** – Put the coarse‑ground coffee in a large jar or pitcher and add the cold water. Stir gently to ensure all grounds are wet.  \n\n3. **Steep** – Cover and place the mixture in the refrigerator. Let it steep for **12 – 16 hours**.  \n\n4. **Strain** – After steeping, strain the brew through a fine‑mesh sieve, cheesecloth, or a coffee filter to remove the grounds.  \n\n5. **Serve** – Keep the finished cold brew refrigerated (2 – 6 °C) and enjoy it chilled, over ice, or mixed with milk.  \n\n**Storage tip (KB‑011 & KB‑001)**  \n- Unopened bottles of Daily Brew cold brew stay refrigerated until the best‑before date.  \n- Once opened, finish the bottle within **7 days** and discard it if left out of the fridge for more than **2 hours**.  \n\nEnjoy your homemade cold brew!",
+    "input_tokens": 1576,
+    "output_tokens": 402,
+    "latency_s": 13.37,
+    "retry_overhead_s": 12.062
+  },
+  {
+    "question": "how to make cold brew at home?",
+    "answer": "Sure! Here’s the simple method from our brewing guide:\n\n1. **Measure your coffee** – Use a **coarse‑ground** Daily Brew coffee (or the Cold Brew Coffee Bags).  \n2. **Mix ratio** – Combine **1 part coffee** with **8 parts cold water** (e.g., 100 g coffee to 800 ml water).  \n3. **Steep** – Place the mixture in the refrigerator and let it steep for **12–16 hours**.  \n4. **Strain** – After steeping, strain the coffee to remove the grounds (a fine‑mesh sieve, cheesecloth, or a coffee filter works well).  \n\nYour cold brew is ready to enjoy chilled, over ice, or mixed with milk. Remember to keep any leftover cold brew refrigerated (2–6 °C) and finish it within 7 days. Enjoy!",
+    "input_tokens": 1575,
+    "output_tokens": 311,
+    "latency_s": 15.09,
+    "retry_overhead_s": 14.14
+  }
+]

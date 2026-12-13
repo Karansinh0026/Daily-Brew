@@ -1,0 +1,44 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "kbSources": ["kb-001", "kb-005", "kb-011", "kb-021"],
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "size": "200 ml × 6 pack",
+  "category": "Cold brew",
+  "tagline": "Our Classic Cold Brew with natural hazelnut flavour.",
+  "price": 600,
+  "mrp": 660,
+  "image": { "src": "/images/hazelnut-cold-brew.jpg", "alt": "A glass of frothy hazelnut coffee with a wooden stirrer" },
+  "badges": ["New", "No added sugar"],
+  "description": "Everything you like about the Classic, with a nutty twist: natural hazelnut flavour and still no added sugar.",
+  "benefits": [
+    { "title": "Flavour without sugar", "text": "Natural hazelnut flavour, with no added sugar, milk or preservatives." },
+    { "title": "Ready to drink", "text": "Chill, open and pour. No brewing needed." },
+    { "title": "Same kick as the Classic", "text": "About 150 mg caffeine in every 200 ml bottle." }
+  ],
+  "ingredients": "100% Arabica coffee, water, natural hazelnut flavour.",
+  "howToServe": [
+    "Chilled, straight from the fridge.",
+    "Over ice.",
+    "Mixed with milk, for a hazelnut iced latte."
+  ],
+  "storage": "Store it like the Classic: refrigerated at 2–6°C and never frozen. Once opened, finish within 7 days.",
+  "faqs": [
+    { "q": "How is it different from the Classic?", "a": "It's our Classic Cold Brew with natural hazelnut flavour added. It is still unsweetened." },
+    { "q": "Does it contain sugar?", "a": "No added sugar, milk or preservatives." },
+    { "q": "How much caffeine is in one bottle?", "a": "About 150 mg in each 200 ml bottle, the same as the Classic." },
+    { "q": "How long does it last after opening?", "a": "Keep it in the fridge at 2–6°C and finish it within 7 days of opening." }
+  ],
+  "askBrewBuddy": [
+    "How much is the Hazelnut Cold Brew?",
+    "How should I store cold brew before opening?",
+    "How much caffeine is in your cold brew?"
+  ],
+  "reviews": {
+    "note": "Sample reviews written for this demo store.",
+    "items": [
+      { "name": "Rohan D.", "rating": 5, "date": "2026-11-18", "text": "Tastes like a treat but no sugar. With cold milk it's my new weekend drink." },
+      { "name": "Fatima A.", "rating": 4, "date": "2026-11-09", "text": "Lovely aroma. The hazelnut is subtle, which I prefer." },
+      { "name": "Karthik V.", "rating": 4, "date": "2026-11-01", "text": "Good change from the Classic. I alternate between the two." }
+    ]
+  }
+}

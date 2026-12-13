@@ -1,0 +1,3 @@
+id: kb-015
+topic: offers
+text: Subscribe and Save: subscribe to Classic Cold Brew 6-packs delivered every 2 or 4 weeks and save 10% on every delivery. You can pause, skip or cancel a subscription anytime from your account, as long as you do it before the next dispatch date.

@@ -1,0 +1,49 @@
+{
+  "slug": "classic-cold-brew",
+  "kbSources": ["kb-001", "kb-005", "kb-006", "kb-011", "kb-015"],
+  "name": "Daily Brew Classic Cold Brew",
+  "size": "200 ml × 6 pack",
+  "category": "Cold brew",
+  "tagline": "Smooth, unsweetened cold brew. Ready to drink.",
+  "price": 540,
+  "mrp": 600,
+  "image": { "src": "/images/classic-cold-brew.jpg", "alt": "A glass of black iced coffee with ice cubes and a straw" },
+  "badges": ["Vegan", "No added sugar", "Gluten-free"],
+  "description": "Our signature cold brew, bottled and ready to drink. Just 100% Arabica coffee and water: no sugar, no milk, no preservatives.",
+  "benefits": [
+    { "title": "Ready in seconds", "text": "Open, pour and drink. No brewing and no equipment needed." },
+    { "title": "Nothing added", "text": "Only 100% Arabica coffee and water. No added sugar, milk or preservatives, so it's vegan and gluten-free." },
+    { "title": "A proper wake-up", "text": "About 150 mg caffeine in every 200 ml bottle." }
+  ],
+  "ingredients": "100% Arabica coffee, water.",
+  "howToServe": [
+    "Chilled, straight from the fridge.",
+    "Over ice, for an iced black coffee.",
+    "Mixed with milk, for a smooth iced latte."
+  ],
+  "storage": "Keep refrigerated at 2–6°C, even before opening, and don't freeze. Once opened, finish within 7 days.",
+  "subscription": {
+    "discountPercent": 10,
+    "intervalsWeeks": [2, 4],
+    "note": "Pause, skip or cancel anytime from your account before the next dispatch date."
+  },
+  "faqs": [
+    { "q": "How long does it last after opening?", "a": "Finish an opened bottle within 7 days, kept in the fridge at 2–6°C. If an opened bottle has been out of the fridge for more than 2 hours, throw it away." },
+    { "q": "Do unopened bottles need the fridge too?", "a": "Yes. Keep unopened bottles refrigerated as well; they are good until the best-before date printed on the bottle. Please don't freeze them." },
+    { "q": "How much caffeine is in one bottle?", "a": "About 150 mg in each 200 ml bottle." },
+    { "q": "Is it sweetened?", "a": "No. It's unsweetened, with no added sugar, milk or preservatives." }
+  ],
+  "askBrewBuddy": [
+    "How long does the cold brew last after opening?",
+    "How does Subscribe and Save work?",
+    "How much caffeine is in your cold brew?"
+  ],
+  "reviews": {
+    "note": "Sample reviews written for this demo store.",
+    "items": [
+      { "name": "Priya S.", "rating": 5, "date": "2026-11-14", "text": "Smooth and not bitter at all. I keep two bottles in the office fridge for the afternoon slump." },
+      { "name": "Arjun M.", "rating": 4, "date": "2026-11-02", "text": "Great over ice with a splash of milk. Wish there was a bigger bottle size." },
+      { "name": "Neha K.", "rating": 5, "date": "2026-10-21", "text": "On the 2-week subscription now. Skipping a delivery when I travel is easy." }
+    ]
+  }
+}

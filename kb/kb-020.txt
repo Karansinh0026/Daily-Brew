@@ -1,0 +1,3 @@
+id: kb-020
+topic: support
+text: The Daily Brew support team is available Monday to Saturday, 9 am to 7 pm IST, on WhatsApp, email and website chat. We reply within 24 hours on working days.

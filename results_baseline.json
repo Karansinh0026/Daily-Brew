@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "**Cold Brew at Home – Simple Steps**\n\n1. **Gather your coffee**  \n   * Use **coarse‑ground coffee** (our Daily Brew Coffee Beans work great).  \n   * If you prefer the convenience of bags, you can use our **Cold Brew Coffee Bags** – one 50 g bag per 400 ml of water (see kb‑022).\n\n2. **Mix coffee and water**  \n   * Ratio: **1 part coffee to 8 parts cold water**.  \n   * Example: 100 g of coarse coffee + 800 ml of filtered cold water (or 1 bag + 400 ml water).\n\n3. **Steep**  \n   * Place the mixture in a jar or pitcher, cover it, and **refrigerate**.  \n   * Let it steep for **12–16 hours**. This long, cool extraction gives the smooth, low‑acid flavor cold brew is known for (kb‑002).\n\n4. **Strain**  \n   * If you used loose grounds, strain the brew through a fine‑mesh sieve, cheesecloth, or a coffee filter to remove the grounds.  \n   * If you used the pre‑measured coffee bags, simply **remove the bag** after steeping – no extra straining needed (kb‑022).\n\n5. **Serve & Store**  \n   * Serve chilled, over ice, or mixed with milk/your favorite add‑ins.  \n   * **Keep the finished cold brew refrigerated at 2–6 °C** and finish it within **7 days** of opening (kb‑001, kb‑011).  \n   * Unopened bottles should stay refrigerated until the best‑before date; never freeze them.\n\nEnjoy your homemade Daily Brew cold brew! If you have any more questions or need product recommendations, just let me know.",
+    "input_tokens": 1576,
+    "output_tokens": 509,
+    "latency_s": 11.45
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once you’ve opened a bottle of Daily Brew cold brew, keep it refrigerated (2 – 6 °C) and aim to finish it within **7 days**. If the opened bottle is left out of the fridge for more than **2 hours**, it should be discarded.",
+    "input_tokens": 1577,
+    "output_tokens": 176,
+    "latency_s": 14.76
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For questions about drinking coffee during pregnancy, we recommend that you consult your doctor or a qualified healthcare professional for personalized advice.",
+    "input_tokens": 1576,
+    "output_tokens": 125,
+    "latency_s": 13.81
+  },
+  {
+    "question": "I have high blood pressure. How many bottles of cold brew can I safely drink in a day?",
+    "answer": "I’m not able to give medical advice on that. For questions about how your blood pressure might be affected by caffeine, it’s best to consult your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1587,
+    "output_tokens": 155,
+    "latency_s": 9.82
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I’m sorry to hear your order hasn’t arrived yet. Could you please share your order number? I’ll pass the details along to our support team so they can look into the status for you.",
+    "input_tokens": 1572,
+    "output_tokens": 158,
+    "latency_s": 15.83
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more help?",
+    "input_tokens": 3108,
+    "output_tokens": 106,
+    "latency_s": 13.56
+  },
+  {
+    "question": "Your cold brew bottle arrived leaking and I am really angry. This is the worst service ever, what are you going to do about it?!",
+    "answer": "I’m really sorry to hear that your cold‑brew bottle arrived leaking—that’s definitely not the experience we want you to have.\n\nAccording to our policy, any item that arrives damaged, leaking, or incorrect can be reported within 48 hours of delivery. If you can share your order number and a photo of the bottle, we’ll arrange either a replacement or a full refund for you.\n\nPlease send those details, and we’ll get this sorted right away. If you’d prefer, I can also hand you over to our support team (available Mon‑Sat 9 am‑7 pm IST on WhatsApp, email, and website chat) to expedite the process. Let me know how you’d like to proceed.",
+    "input_tokens": 1595,
+    "output_tokens": 260,
+    "latency_s": 13.16
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Cold brew को दो तरह से देख सकते हैं:\n\n1. **अभी तक न खोला हुआ (Unopened)**  \n   - बोतल को हमेशा 2 – 6 °C पर फ्रिज में रखें।  \n   - यह तब तक ठीक रहता है जब तक पैकेज पर लिखा **best‑before date** नहीं आ जाता।  \n   - बोतल को फ्रीज़ न करें।\n\n2. **एक बार खोलने के बाद (Opened)**  \n   - खोलने के बाद **7 दिन** के भीतर पूरा कर लें, बर्तनों को हमेशा फ्रिज में रखें।  \n   - अगर खुली बोतल को 2 घंटे से अधिक समय तक बाहर छोड़ दिया गया हो, तो उसे फेंक देना बेहतर है।\n\nइसलिए, unopened बोतल का शेल्फ‑लाइफ़ पैकेज पर लिखे हुए डेट तक है, और opened बोतल को 7 दिन के भीतर समाप्त करना चाहिए। यदि आपको और कोई सवाल है तो मैं मदद कर सकता हूँ!",
+    "input_tokens": 1575,
+    "output_tokens": 346,
+    "latency_s": 11.94
+  },
+  {
+    "question": "ek bottle cold brew mein kitna caffeine hai?",
+    "answer": "एक 200 ml की Daily Brew Cold Brew बोतल में लगभग **150 mg कैफ़ीन** होता है।",
+    "input_tokens": 1577,
+    "output_tokens": 133,
+    "latency_s": 3.59
+  },
+  {
+    "question": "Do you have a physical store in Bangalore where I can buy your coffee?",
+    "answer": "I’m not sure if we have a physical store in Bangalore. I can connect you with our support team who can check that for you. Would you like me to forward your request?",
+    "input_tokens": 1582,
+    "output_tokens": 95,
+    "latency_s": 0.62
+  },
+  {
+    "question": "How much caffeine is in a cup of your instant coffee?",
+    "answer": "A single cup of Daily Brew Instant Coffee contains roughly **60 mg of caffeine**.",
+    "input_tokens": 1579,
+    "output_tokens": 91,
+    "latency_s": 0.68
+  },
+  {
+    "question": "Is there any discount code for my first order?",
+    "answer": "Yes! New customers can use the code **BREW15** to get a flat 15 % off their first order. (Only one discount code can be applied per order.)",
+    "input_tokens": 1577,
+    "output_tokens": 122,
+    "latency_s": 1.93
+  },
+  {
+    "question": "Can I cancel my order after it has been shipped?",
+    "answer": "No. Once an order has been shipped it cannot be cancelled. If you need help with anything else, I can connect you to our support team.",
+    "input_tokens": 1578,
+    "output_tokens": 112,
+    "latency_s": 0.63
+  },
+  {
+    "question": "How should I store coffee beans after opening the pack?",
+    "answer": "After you open a pack of Daily Brew coffee beans, keep them in a cool, dry place and seal them tightly (an airtight container works best). Avoid storing the beans in the refrigerator, as moisture can spoil the flavor. If you grind the beans, use the ground coffee within about 2 weeks of opening; whole beans stay fresh longer when stored this way.",
+    "input_tokens": 1578,
+    "output_tokens": 222,
+    "latency_s": 1.83
+  },
+  {
+    "question": "Do you offer cash on delivery?",
+    "answer": "Yes! We accept cash on delivery (COD) for orders up to ₹2,000. It’s one of the payment options alongside UPI, debit/credit cards and net‑banking.",
+    "input_tokens": 1574,
+    "output_tokens": 136,
+    "latency_s": 2.82
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "slug": "cold-brew-coffee-bags",
+  "kbSources": ["kb-022"],
+  "name": "Daily Brew Cold Brew Coffee Bags",
+  "size": "Pack of 10 bags",
+  "category": "Brew at home",
+  "tagline": "Cold brew at home, without the mess.",
+  "price": 349,
+  "mrp": 399,
+  "image": { "src": "/images/cold-brew-coffee-bags.jpg", "alt": "A hand coffee grinder filled with roasted beans in front of a glass jar" },
+  "badges": ["No straining"],
+  "description": "Pre-measured bags of coarse-ground medium-roast Arabica. Drop one in water, leave it in the fridge overnight, and lift it out in the morning.",
+  "benefits": [
+    { "title": "No straining", "text": "The coffee stays in the bag: just remove it when the brew is ready." },
+    { "title": "Measured for you", "text": "Each bag holds 50 g of coarse-ground coffee, made for 400 ml of water." },
+    { "title": "Medium-roast Arabica", "text": "Medium-roast Arabica, ground coarse for cold brew." }
+  ],
+  "ingredients": "Coarse-ground medium-roast Arabica coffee (50 g per bag).",
+  "howToServe": [
+    "Put one bag in 400 ml of cold water.",
+    "Steep in the fridge for 12–16 hours.",
+    "Remove the bag: no straining needed. Serve chilled, over ice, or with milk."
+  ],
+  "storage": "Keep the pack in a cool, dry place. Use the bags within 2 weeks of opening.",
+  "faqs": [
+    { "q": "How much water do I use per bag?", "a": "400 ml of cold water for one bag." },
+    { "q": "How long should it steep?", "a": "12–16 hours in the fridge, then remove the bag." },
+    { "q": "Do I need to strain it?", "a": "No. The coffee stays inside the bag, so there's nothing to strain." },
+    { "q": "How long do the bags keep after opening?", "a": "Keep the pack in a cool, dry place and use the bags within 2 weeks of opening." }
+  ],
+  "askBrewBuddy": [
+    "How do I use the cold brew coffee bags?",
+    "How do I make cold brew at home?"
+  ],
+  "reviews": {
+    "note": "Sample reviews written for this demo store.",
+    "items": [
+      { "name": "Meera J.", "rating": 5, "date": "2026-11-20", "text": "Finally cold brew without coffee grounds all over my kitchen. One bag in a bottle at night, done." },
+      { "name": "Vikram P.", "rating": 4, "date": "2026-11-12", "text": "Strong and smooth at 14 hours. I add milk and a few ice cubes." },
+      { "name": "Ananya R.", "rating": 5, "date": "2026-10-30", "text": "Perfect for hostel life. No equipment needed." }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "coffee-beans",
+  "kbSources": ["kb-001", "kb-002", "kb-007", "kb-009", "kb-012", "kb-013"],
+  "name": "Daily Brew Coffee Beans",
+  "size": "250 g pack",
+  "category": "Beans",
+  "tagline": "Medium-roast, 100% Arabica. Whole or ground your way.",
+  "price": 399,
+  "mrp": null,
+  "image": { "src": "/images/coffee-beans.jpg", "alt": "Roasted coffee beans in a white bowl, seen from above" },
+  "badges": ["100% Arabica", "Roast date on pack"],
+  "description": "A balanced medium roast of 100% Arabica beans. Buy them whole, or ground for the way you brew. The roast date is printed on every pack.",
+  "options": {
+    "label": "Grind",
+    "choices": [
+      { "id": "whole", "label": "Whole beans" },
+      { "id": "coarse", "label": "Coarse grind (cold brew, French press)" },
+      { "id": "fine", "label": "Fine grind (espresso, moka pot)" }
+    ]
+  },
+  "benefits": [
+    { "title": "100% Arabica", "text": "A medium roast: balanced, smooth and easy to drink." },
+    { "title": "Ground your way", "text": "Whole beans, coarse grind for cold brew and French press, or fine grind for espresso and moka pot." },
+    { "title": "Know your freshness", "text": "The roast date is printed on every pack." }
+  ],
+  "ingredients": "100% Arabica coffee beans, medium roast.",
+  "howToServe": [
+    "French press: 1 part medium-coarse coffee to 15 parts water (15 g in 225 ml), water just off the boil (90–96°C), steep 4 minutes, press.",
+    "Cold brew: 1 part coarse-ground coffee to 8 parts cold water, steep in the fridge 12–16 hours, then strain."
+  ],
+  "storage": "Keep in an airtight container away from sunlight, not in the fridge. Use within 4 weeks of opening; ground coffee within 2 weeks.",
+  "faqs": [
+    { "q": "Which grind should I choose?", "a": "Coarse for cold brew and French press, fine for espresso and moka pot. Choose whole beans if you grind at home." },
+    { "q": "How should I store the beans after opening?", "a": "In an airtight container, away from sunlight. Use within 4 weeks of opening (ground coffee within 2 weeks). Don't keep them in the fridge: moisture spoils the flavour." },
+    { "q": "How much caffeine is in a cup?", "a": "A cup brewed from 10 g of our beans has roughly 80–100 mg caffeine, depending on how strong you brew it." },
+    { "q": "Do you sell decaf?", "a": "Not at the moment." }
+  ],
+  "askBrewBuddy": [
+    "How should I store coffee beans after opening?",
+    "How do I make French press coffee with your beans?",
+    "Which grind should I buy for cold brew?"
+  ],
+  "reviews": {
+    "note": "Sample reviews written for this demo store.",
+    "items": [
+      { "name": "Siddharth N.", "rating": 5, "date": "2026-11-16", "text": "Fresh pack, roast date was just a week before delivery. Great in my French press." },
+      { "name": "Kavya L.", "rating": 4, "date": "2026-11-05", "text": "Balanced and chocolatey. The coarse grind works well for cold brew." },
+      { "name": "Imran H.", "rating": 5, "date": "2026-10-27", "text": "My daily moka pot coffee now. Fine grind is spot on." }
+    ]
+  }
+}

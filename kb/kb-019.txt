@@ -1,0 +1,3 @@
+id: kb-019
+topic: orders
+text: We currently deliver only within India. Enter your pin code at checkout to check delivery. We ship with Delhivery and BlueDart. Once your order ships, you get the courier name and tracking number (AWB) by SMS and email.

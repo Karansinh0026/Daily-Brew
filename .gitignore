@@ -1,0 +1,15 @@
+# Secrets: never commit the real key file
+.env
+
+# Generated / local files
+*.db
+*.log
+logs/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Frontend
+node_modules/
+frontend/dist/

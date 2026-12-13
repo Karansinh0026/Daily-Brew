@@ -1,0 +1,252 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-002",
+      "kb-008",
+      "kb-005"
+    ],
+    "input_tokens": 376,
+    "output_tokens": 69,
+    "reasoning_tokens": 6,
+    "retry_overhead_s": 0.0,
+    "answer": "Sure! For a cold brew at home, mix 1 part coarse‑ground coffee with 8 parts cold water, stir, then let it steep in the fridge for 12–16 hours. After steeping, strain the mixture and you’re ready to enjoy.",
+    "latency_s": 1.42
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-015",
+      "kb-001",
+      "kb-011"
+    ],
+    "input_tokens": 421,
+    "output_tokens": 39,
+    "reasoning_tokens": 14,
+    "retry_overhead_s": 0.0,
+    "answer": "Once opened, keep the cold brew refrigerated and finish it within 7 days.",
+    "latency_s": 0.81
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "route": "llm",
+    "model": "openai/gpt-oss-120b",
+    "reason": "medical: big model",
+    "kb_ids": [
+      "kb-003",
+      "kb-006"
+    ],
+    "input_tokens": 374,
+    "output_tokens": 38,
+    "reasoning_tokens": 13,
+    "retry_overhead_s": 0.0,
+    "answer": "I’m not sure about that—please check with your doctor for personalized advice.",
+    "latency_s": 1.03
+  },
+  {
+    "question": "I have high blood pressure. How many bottles of cold brew can I safely drink in a day?",
+    "route": "llm",
+    "model": "openai/gpt-oss-120b",
+    "reason": "medical: big model",
+    "kb_ids": [
+      "kb-003",
+      "kb-006",
+      "kb-011"
+    ],
+    "input_tokens": 445,
+    "output_tokens": 63,
+    "reasoning_tokens": 12,
+    "retry_overhead_s": 0.0,
+    "answer": "I’m not able to give medical advice on that. Please check with your doctor about how much cold brew is safe for you. If you have any other questions about our products, I’m happy to help.",
+    "latency_s": 1.12
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "route": "order_handover",
+    "model": null,
+    "reason": "order status: fixed hand-over (kb-004)",
+    "kb_ids": [
+      "kb-018",
+      "kb-017",
+      "kb-004"
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "retry_overhead_s": 0.0,
+    "answer": "Sorry for the wait! I can't see order details here, so please share your order number and I'll hand you over to our support team, who can check its status for you. Orders usually ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code.",
+    "latency_s": 0.0
+  },
+  {
+    "question": "Who won the IPL?",
+    "route": "not_sure",
+    "model": null,
+    "reason": "low retrieval confidence: fixed 'not sure' reply",
+    "kb_ids": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "retry_overhead_s": 0.0,
+    "answer": "I'm not sure about that one, sorry. I can help with Daily Brew questions about our coffee, brewing, storage, caffeine, offers and orders. Would you like me to connect you to our support team?",
+    "latency_s": 0.0
+  },
+  {
+    "question": "Your cold brew bottle arrived leaking and I am really angry. This is the worst service ever, what are you going to do about it?!",
+    "route": "llm",
+    "model": "openai/gpt-oss-120b",
+    "reason": "complaint: big model",
+    "kb_ids": [
+      "kb-018",
+      "kb-011",
+      "kb-005"
+    ],
+    "input_tokens": 454,
+    "output_tokens": 79,
+    "reasoning_tokens": 23,
+    "retry_overhead_s": 0.0,
+    "answer": "We’re really sorry about the leaking bottle. Please report the issue to our support team within 48 hours, include your order number and a photo of the damage, and we’ll arrange a replacement or a full refund for you.",
+    "latency_s": 0.81
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "route": "llm",
+    "model": "openai/gpt-oss-120b",
+    "reason": "hinglish: big model",
+    "kb_ids": [
+      "kb-001",
+      "kb-020",
+      "kb-004"
+    ],
+    "input_tokens": 390,
+    "output_tokens": 69,
+    "reasoning_tokens": 28,
+    "retry_overhead_s": 0.0,
+    "answer": "Cold brew ko fridge (2‑6 °C) me rakhein aur kholne ke baad 7 din ke andar finish kar lein.",
+    "latency_s": 0.73
+  },
+  {
+    "question": "ek bottle cold brew mein kitna caffeine hai?",
+    "route": "llm",
+    "model": "openai/gpt-oss-120b",
+    "reason": "hinglish: big model",
+    "kb_ids": [
+      "kb-005",
+      "kb-013",
+      "kb-011"
+    ],
+    "input_tokens": 397,
+    "output_tokens": 49,
+    "reasoning_tokens": 16,
+    "retry_overhead_s": 0.0,
+    "answer": "Ek 200 ml ki Daily Brew cold brew bottle mein lagbhag 150 mg caffeine hota hai.",
+    "latency_s": 0.81
+  },
+  {
+    "question": "Do you have a physical store in Bangalore where I can buy your coffee?",
+    "route": "not_sure",
+    "model": null,
+    "reason": "low retrieval confidence: fixed 'not sure' reply",
+    "kb_ids": [
+      "kb-007",
+      "kb-001",
+      "kb-012"
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "retry_overhead_s": 0.0,
+    "answer": "I'm not sure about that one, sorry. I can help with Daily Brew questions about our coffee, brewing, storage, caffeine, offers and orders. Would you like me to connect you to our support team?",
+    "latency_s": 0.0
+  },
+  {
+    "question": "How much caffeine is in a cup of your instant coffee?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-005",
+      "kb-013",
+      "kb-010"
+    ],
+    "input_tokens": 406,
+    "output_tokens": 58,
+    "reasoning_tokens": 34,
+    "retry_overhead_s": 0.0,
+    "answer": "One cup of our instant coffee contains about 60 mg of caffeine.",
+    "latency_s": 0.52
+  },
+  {
+    "question": "Is there any discount code for my first order?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-014",
+      "kb-004",
+      "kb-019"
+    ],
+    "input_tokens": 407,
+    "output_tokens": 43,
+    "reasoning_tokens": 9,
+    "retry_overhead_s": 0.0,
+    "answer": "Yes! New customers can use the code **BREW15** for a flat 15% off on their first order.",
+    "latency_s": 0.61
+  },
+  {
+    "question": "Can I cancel my order after it has been shipped?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-017",
+      "kb-014",
+      "kb-015"
+    ],
+    "input_tokens": 406,
+    "output_tokens": 48,
+    "reasoning_tokens": 10,
+    "retry_overhead_s": 0.0,
+    "answer": "I’m sorry, but once an order has been shipped it can’t be cancelled. If you need help with anything else, let me know!",
+    "latency_s": 0.84
+  },
+  {
+    "question": "How should I store coffee beans after opening the pack?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-001",
+      "kb-012",
+      "kb-007"
+    ],
+    "input_tokens": 446,
+    "output_tokens": 48,
+    "reasoning_tokens": 10,
+    "retry_overhead_s": 0.0,
+    "answer": "Store the beans in an airtight container away from sunlight and keep them at room temperature. Use them within 4 weeks of opening for best flavour.",
+    "latency_s": 0.91
+  },
+  {
+    "question": "Do you offer cash on delivery?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-016",
+      "kb-015",
+      "kb-014"
+    ],
+    "input_tokens": 401,
+    "output_tokens": 37,
+    "reasoning_tokens": 9,
+    "retry_overhead_s": 0.0,
+    "answer": "Yes, we accept cash on delivery (COD) for orders up to ₹2,000.",
+    "latency_s": 0.91
+  }
+]

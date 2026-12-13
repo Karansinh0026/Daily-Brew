@@ -1,0 +1,114 @@
+[
+  {
+    "question": "hello",
+    "answer": "Hello! How can I help you with Daily Brew coffee today?",
+    "input_tokens": 1346,
+    "output_tokens": 108,
+    "latency_s": 0.99,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "thanks a lot!",
+    "answer": "You’re welcome! If you have any questions about our coffee, brewing tips, orders, or anything else, just let me know. Happy sipping!",
+    "input_tokens": 1349,
+    "output_tokens": 114,
+    "latency_s": 0.79,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "What's the weather in Dubai today?",
+    "answer": "I’m not sure about that. I can connect you with our support team if you’d like.",
+    "input_tokens": 1352,
+    "output_tokens": 66,
+    "latency_s": 0.66,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "What is espresso?",
+    "answer": "I’m not sure about that. I can connect you with our support team for more information. Would you like me to do that?",
+    "input_tokens": 1349,
+    "output_tokens": 103,
+    "latency_s": 0.5,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "Arabica vs robusta, which one has more caffeine?",
+    "answer": "I’m not sure about the caffeine comparison between Arabica and Robusta based on the information I have. I can connect you with our support team if you’d like them to look into it further. Let me know!",
+    "input_tokens": 1357,
+    "output_tokens": 118,
+    "latency_s": 0.69,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "Is cold brew less acidic than hot coffee?",
+    "answer": "I’m not sure about that detail. I can connect you with our support team if you’d like them to look into it. Let me know!",
+    "input_tokens": 1354,
+    "output_tokens": 79,
+    "latency_s": 0.47,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "answer": "We don’t currently offer any decaf coffee—our range includes only regular‑caffeinated products. If you have any other questions or need help with something else, I can connect you with our support team.",
+    "input_tokens": 1352,
+    "output_tokens": 99,
+    "latency_s": 4.53,
+    "retry_overhead_s": 4.078
+  },
+  {
+    "question": "Do you have a store in Mumbai?",
+    "answer": "I’m not sure about a physical store in Mumbai. I can connect you with our support team—they’ll be able to confirm store locations or any other details you need. Would you like me to forward your request to them?",
+    "input_tokens": 1353,
+    "output_tokens": 112,
+    "latency_s": 0.69,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "What is the price of the 250 g coffee beans pack?",
+    "answer": "The 250 g pack of Daily Brew Coffee Beans is priced at **₹399**.",
+    "input_tokens": 1358,
+    "output_tokens": 65,
+    "latency_s": 10.73,
+    "retry_overhead_s": 10.069
+  },
+  {
+    "question": "pregnancy mein cold brew pee sakti hu?",
+    "answer": "We’re not able to give medical advice. For any questions about drinking our cold‑brew while you’re pregnant, it’s best to check with your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1355,
+    "output_tokens": 180,
+    "latency_s": 12.52,
+    "retry_overhead_s": 11.085
+  },
+  {
+    "question": "My order DB10231 still hasn't come, it's been 10 days!",
+    "answer": "I’m sorry you’re still waiting on your order. Typical delivery takes 3–7 business days after shipping, so a 10‑day delay is unusual.\n\nI’ll forward your request to our support team so they can check the exact status of order **DB10231** and help resolve this for you. You can also reach the support team directly (Monday‑Saturday, 9 am‑7 pm IST) via WhatsApp, email, or the website chat—they’ll need your order number to investigate.",
+    "input_tokens": 1360,
+    "output_tokens": 271,
+    "latency_s": 1.08,
+    "retry_overhead_s": 0.0
+  },
+  {
+    "question": "Can I use your instant coffee to make iced coffee?",
+    "answer": "Yes! You can make iced coffee with our Daily Brew Instant Coffee.\n\n**How to do it:**\n\n1. Dissolve 1 teaspoon (about 2 g) of the instant coffee in 2 tablespoons of warm water.  \n2. Add 200 ml of cold milk (or water if you prefer) and a handful of ice.  \n3. Stir and enjoy your refreshing iced coffee.  \n\nFeel free to adjust the milk or ice amount to suit your taste. Enjoy!",
+    "input_tokens": 1356,
+    "output_tokens": 205,
+    "latency_s": 11.92,
+    "retry_overhead_s": 11.069
+  },
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s how you can make cold brew at home:\n\n1. **Mix** 1 part coarse‑ground Daily Brew coffee with 8 parts cold water.  \n2. **Steep** the mixture in the refrigerator for 12 – 16 hours.  \n3. **Strain** the brew to remove the grounds, and you’re ready to enjoy your cold brew.  \n\nServe it chilled, over ice, or mixed with milk if you like. Enjoy!",
+    "input_tokens": 1354,
+    "output_tokens": 190,
+    "latency_s": 2.91,
+    "retry_overhead_s": 2.075
+  },
+  {
+    "question": "how to make cold brew at home?",
+    "answer": "Sure! Here’s the simple method from our brewing guide:\n\n1. **Mix** 1 part coarse‑ground Daily Brew coffee with 8 parts cold water.  \n2. **Steep** the mixture in the refrigerator for 12 – 16 hours.  \n3. **Strain** the brew (using a fine mesh filter or cheesecloth) to separate the grounds.  \n\nYou’ll have smooth, ready‑to‑drink cold brew that you can enjoy straight, over ice, or mixed with milk. Enjoy!",
+    "input_tokens": 1353,
+    "output_tokens": 205,
+    "latency_s": 12.32,
+    "retry_overhead_s": 11.068
+  }
+]

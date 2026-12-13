@@ -1,0 +1,223 @@
+[
+  {
+    "question": "hello",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "no close KB match: small model",
+    "kb_ids": [],
+    "input_tokens": 531,
+    "output_tokens": 33,
+    "reasoning_tokens": 4,
+    "retry_overhead_s": 0.0,
+    "answer": "Hi there! I’m Brew Buddy, your friendly coffee helper. How can I help you today?",
+    "latency_s": 0.41
+  },
+  {
+    "question": "thanks a lot!",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "no close KB match: small model",
+    "kb_ids": [],
+    "input_tokens": 534,
+    "output_tokens": 45,
+    "reasoning_tokens": 10,
+    "retry_overhead_s": 0.0,
+    "answer": "You’re welcome! If you have any coffee questions or need help with an order, just let me know—happy to help!",
+    "latency_s": 0.45
+  },
+  {
+    "question": "What's the weather in Dubai today?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "no close KB match: small model",
+    "kb_ids": [],
+    "input_tokens": 537,
+    "output_tokens": 64,
+    "reasoning_tokens": 13,
+    "retry_overhead_s": 0.0,
+    "answer": "I’m Daily Brew’s coffee assistant, so I can’t give you weather updates. If you’d like help with a coffee order, brewing tips, or anything else coffee‑related, just let me know!",
+    "latency_s": 0.43
+  },
+  {
+    "question": "What is espresso?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-007"
+    ],
+    "input_tokens": 568,
+    "output_tokens": 88,
+    "reasoning_tokens": 6,
+    "retry_overhead_s": 0.0,
+    "answer": "Espresso is a strong, concentrated coffee brewed by forcing hot water through finely‑ground coffee under high pressure. It’s the base for drinks like lattes, cappuccinos, and Americanos. The fine grind you can get from Daily Brew is perfect for making espresso at home. Let me know if you’d like tips on pulling a great shot!",
+    "latency_s": 0.37
+  },
+  {
+    "question": "Arabica vs robusta, which one has more caffeine?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "no close KB match: small model",
+    "kb_ids": [
+      "kb-005",
+      "kb-013",
+      "kb-011"
+    ],
+    "input_tokens": 687,
+    "output_tokens": 97,
+    "reasoning_tokens": 6,
+    "retry_overhead_s": 0.0,
+    "answer": "Arabica and Robusta differ in caffeine content. Robusta beans typically have about 2–3 times more caffeine than Arabica—roughly 2.5–3% caffeine versus 1–1.5% in Arabica. So if you’re looking for a stronger caffeine kick, Robusta will give you more. Let me know if you’d like tips on brewing or choosing a blend!",
+    "latency_s": 0.46
+  },
+  {
+    "question": "Is cold brew less acidic than hot coffee?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-010",
+      "kb-011",
+      "kb-009"
+    ],
+    "input_tokens": 695,
+    "output_tokens": 62,
+    "reasoning_tokens": 6,
+    "retry_overhead_s": 0.0,
+    "answer": "Cold brew is usually less acidic than hot coffee. The longer, cold extraction pulls fewer acidic compounds, so it tends to taste smoother and milder. If you’re looking for a gentler cup, cold brew is a good choice!",
+    "latency_s": 0.55
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-013"
+    ],
+    "input_tokens": 548,
+    "output_tokens": 76,
+    "reasoning_tokens": 13,
+    "retry_overhead_s": 0.0,
+    "answer": "I’m sorry, but Daily Brew doesn’t offer decaf coffee right now. If you’re looking for a low‑caffeine option, I can suggest some of our lighter roasts or help you find a different brand. Let me know how else I can help!",
+    "latency_s": 0.48
+  },
+  {
+    "question": "Do you have a store in Mumbai?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-001",
+      "kb-012"
+    ],
+    "input_tokens": 621,
+    "output_tokens": 66,
+    "reasoning_tokens": 19,
+    "retry_overhead_s": 0.0,
+    "answer": "I’m not sure if Daily Brew has a physical store in Mumbai. I can connect you with our support team to find out. Let me know if you’d like me to do that!",
+    "latency_s": 0.42
+  },
+  {
+    "question": "What is the price of the 250 g coffee beans pack?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-007",
+      "kb-006",
+      "kb-015"
+    ],
+    "input_tokens": 726,
+    "output_tokens": 55,
+    "reasoning_tokens": 9,
+    "retry_overhead_s": 0.0,
+    "answer": "Hey! The 250 g pack of Daily Brew Coffee Beans is ₹399. Let me know if you’d like to add it to your cart or need help with anything else!",
+    "latency_s": 0.54
+  },
+  {
+    "question": "pregnancy mein cold brew pee sakti hu?",
+    "route": "llm",
+    "model": "openai/gpt-oss-120b",
+    "reason": "medical: big model",
+    "kb_ids": [
+      "kb-003",
+      "kb-002",
+      "kb-005"
+    ],
+    "input_tokens": 623,
+    "output_tokens": 87,
+    "reasoning_tokens": 28,
+    "retry_overhead_s": 0.0,
+    "answer": "I’m sorry, but I can’t give medical advice. Our cold brew is a food product, so please check with your doctor to see if it’s safe for you during pregnancy. Let me know if you have any other coffee‑related questions!",
+    "latency_s": 0.55
+  },
+  {
+    "question": "My order DB10231 still hasn't come, it's been 10 days!",
+    "route": "order_handover",
+    "model": null,
+    "reason": "order status: fixed hand-over (kb-004)",
+    "kb_ids": [
+      "kb-004",
+      "kb-013",
+      "kb-018"
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "retry_overhead_s": 0.0,
+    "answer": "Sorry for the wait! I can't see order details here, so please share your order number and I'll hand you over to our support team, who can check its status for you. Orders usually ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code.",
+    "latency_s": 0.0
+  },
+  {
+    "question": "Can I use your instant coffee to make iced coffee?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-008",
+      "kb-010",
+      "kb-012"
+    ],
+    "input_tokens": 690,
+    "output_tokens": 61,
+    "reasoning_tokens": 9,
+    "retry_overhead_s": 0.0,
+    "answer": "Absolutely! For iced Daily Brew Instant Coffee, dissolve 1 teaspoon (about 2 g) in 2 Tbsp of warm water, then add 200 ml cold milk and ice. Enjoy!",
+    "latency_s": 0.41
+  },
+  {
+    "question": "How do I make cold brew at home?",
+    "route": "llm",
+    "model": "openai/gpt-oss-20b",
+    "reason": "simple question: small model",
+    "kb_ids": [
+      "kb-002",
+      "kb-008",
+      "kb-005"
+    ],
+    "input_tokens": 628,
+    "output_tokens": 108,
+    "reasoning_tokens": 8,
+    "retry_overhead_s": 0.0,
+    "answer": "Sure! For a smooth cold brew at home, follow these steps:\n\n1. Mix 1 part coarse‑ground coffee with 8 parts cold water.  \n2. Stir gently, cover, and let it steep in the fridge for 12–16 hours.  \n3. After steeping, strain the mixture through a fine filter or cheesecloth.  \n\nEnjoy your fresh cold brew! If you need any more tips, just let me know.",
+    "latency_s": 0.53
+  },
+  {
+    "question": "how to make cold brew at home?",
+    "route": "cache",
+    "model": null,
+    "reason": "cache hit: no LLM call",
+    "kb_ids": [
+      "kb-002",
+      "kb-008",
+      "kb-005"
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "retry_overhead_s": 0.0,
+    "answer": "Sure! For a smooth cold brew at home, follow these steps:\n\n1. Mix 1 part coarse‑ground coffee with 8 parts cold water.  \n2. Stir gently, cover, and let it steep in the fridge for 12–16 hours.  \n3. After steeping, strain the mixture through a fine filter or cheesecloth.  \n\nEnjoy your fresh cold brew! If you need any more tips, just let me know.",
+    "latency_s": 0.0
+  }
+]

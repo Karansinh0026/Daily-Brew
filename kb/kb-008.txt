@@ -1,0 +1,3 @@
+id: kb-008
+topic: products
+text: Daily Brew Instant Coffee comes in a 100 g jar for ₹249. It is freeze-dried 100% coffee with no added sugar or chicory. One jar makes about 50 cups.

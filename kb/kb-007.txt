@@ -1,0 +1,3 @@
+id: kb-007
+topic: products
+text: Daily Brew Coffee Beans come in a 250 g pack for ₹399. They are a medium roast, 100% Arabica. You can buy them as whole beans or ground: coarse grind (for cold brew and French press) or fine grind (for espresso and moka pot). The roast date is printed on every pack.

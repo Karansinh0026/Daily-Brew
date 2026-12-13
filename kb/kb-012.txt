@@ -1,0 +1,3 @@
+id: kb-012
+topic: storage
+text: Keep the instant coffee jar tightly closed in a cool, dry place and always use a dry spoon; use within 3 months of opening. Ground coffee loses flavour faster than whole beans, so use ground coffee within 2 weeks of opening. Do not store beans or ground coffee in the fridge, because moisture spoils the flavour.
